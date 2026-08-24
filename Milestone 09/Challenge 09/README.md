@@ -40,5 +40,5 @@ The backend includes `backend/test-crud.sh`, a repeatable smoke test for create,
 ## Submission Links
 - Live frontend: pending deployment
 - Live backend: pending deployment
-- Pull request: pending
+- Pull request: https://github.com/Haritrivenialeti20/Project-Engineering-crud/pull/1
 - Demo video: [Focus Log CRUD Demo](https://drive.google.com/file/d/11yIiri6QLWHIrIbYGnHO9Uy4iGY1tt8w/view?usp=drivesdk)

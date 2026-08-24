@@ -1,0 +1,14 @@
+flowchart LR
+    U[User in browser] --> F[Frontend\nHTML + CSS + vanilla JS]
+    F -->|HTTP JSON fetch| A[Express API\nNode.js :3000]
+    A --> D[(SQLite\nfocus-log.db)]
+    A --> H[GET /health]
+    F -.->|Static hosting target| N[Netlify or GitHub Pages]
+    A -.->|Service hosting target| R[Render Web Service]
+
+    classDef client fill:#d6ef71,stroke:#1d2520,color:#1d2520
+    classDef server fill:#1d2520,stroke:#d6ef71,color:#ffffff
+    classDef data fill:#f8d39b,stroke:#1d2520,color:#1d2520
+    class U,F,N client
+    class A,H,R server
+    class D data

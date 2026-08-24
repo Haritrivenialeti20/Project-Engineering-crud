@@ -34,8 +34,11 @@ Serve the `frontend` directory with any static server, then open it in a browser
 ## Deployment Notes
 Deploy `backend` as a Render Web Service with build command `npm install` and start command `npm start`. Deploy `frontend` to Netlify or GitHub Pages. No `.env` file is committed.
 
+## Verification
+The backend includes `backend/test-crud.sh`, a repeatable smoke test for create, read, update, and delete. Run it while the API is listening on port 3000.
+
 ## Submission Links
 - Live frontend: pending deployment
 - Live backend: pending deployment
-- Pull request: pending
-- Demo video: pending
+- Pull request: https://github.com/Haritrivenialeti20/Project-Engineering-crud/pull/1
+- Demo video: [Focus Log CRUD Demo](https://drive.google.com/file/d/11yIiri6QLWHIrIbYGnHO9Uy4iGY1tt8w/view?usp=drivesdk)
